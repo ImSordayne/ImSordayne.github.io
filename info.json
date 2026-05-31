@@ -3,11 +3,13 @@
         "cover":"https://raw.githubusercontent.com/ImSordayne/QtLearning/ce2813e66d41a2941b9969f180eacd816602d1e5/logo.svg",
         "name":"QtLearning",
         "version":"0.0.1",
-        "introduction":"一个简单的Qt学习仓库"
+        "introduction":"一个简单的Qt学习仓库",
+        "url":"https://github.com/ImSordayne/QtLearning"
     },{
         "cover":"https://raw.githubusercontent.com/ImSordayne/ColorfulCraftLauncher/d9e529529070b81ee9d92da498ee537bce7b4030/resources/icon/Logo-noBackground.svg",
         "name":"ColorfulCraftLauncher",
         "version":"开发中",
-        "introduction":"一个用C++编写基于Qt框架的跨平台Minecraft启动器"
+        "introduction":"一个用C++编写基于Qt框架的跨平台Minecraft启动器",
+        "url":"https://github.com/ImSordayne/ColorfulCraftLauncher"
     }]
 }
